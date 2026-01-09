@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+
+# Firebase private key
+firebase-key.json
+
+# logs
+*.log
